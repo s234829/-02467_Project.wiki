@@ -7,3 +7,8 @@ You can explore the dataset for yourself via this link [Download meta](https://m
 
 $$2+2=4 \leftrightarrow 2^2$$
 
+<figure>
+    <img src="https://github.com/s234829/-02467_Project/blob/main/Graph.png"
+         alt="Network graph test">
+    <figcaption>Testing if I can edit an image in markdown.</figcaption>
+</figure>
