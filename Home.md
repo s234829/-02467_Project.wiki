@@ -144,9 +144,15 @@ Closeness centrality measures nodes that are efficiently connected to a diverse 
 | 9    | The Hobbit: Desolation of Smaug (SE)       | 0.2104          |
 | 10   | John Carter                                | 0.2094          |
 
+Firstly, and very unsurprisingly Star Wars dominate the charts. As does various marvel movies/other superhero flicks and the usual suspects like The Twilight Zone and Downtown Abbey. These simply are extremely popular movies that many people have reviewed. The interesting takeaway here, is that christmas movies are uniquely present in the eigen centrality. All of these are Christmas/Drama movies which makes sense given the preponderance of drama in our dataset. Christmas movies therefore are niche but at the intersection of drama/extreme popularity that pushes them to the top. 
 
+In terms of applications to real world recommendation systems, centrality measures within communities and in the broad graph structure can help identify movies with broad appeal that will also serve as gateway drugs into more niche ecosystems. Using these you can therefore make a highly effective recommendation system with the ability to give the user explorative items that are known to be "safe" picks, that may also introduce them to a new community interest. 
 
+Thus we have gone over extensive numerical and visual analysis of the graph structure and shown how it can be a highly effective tool as a content recommendation system for new users as their interests converge. 
 
+# Natural Language Processing
+
+please write something here :)
 
 
 
