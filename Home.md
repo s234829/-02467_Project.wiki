@@ -46,10 +46,17 @@ Our final graph has 20,711 nodes and 91,728 edges.
 
 In this section we wish to first investigate the general features of the graph. Getting an overview of its general structure will allow us to gain insights into what kind of communities are forming among the users, what movies tend to attract similar consumer habits and indeed what Movies might dominate the network. With these insights we can for instance generate intelligent recommendations to users. Lets first look at the degree distribution:
 
+![Degree Distribution](https://github.com/s234829/-02467_Project/blob/main/Figures/degree_dist.png)
 
+Each of our network nodes has a degree. This is simply the amount of edges connected to it. In other words, how many other nodes are connected to it. This degree distribution can tell us a lot about the structural make up of the network. On the loglog plot above you see on the x-axis the degree k of a node, and on the y-axis the probability that a node has degree k. We have plotted a random network for comparison with same probability and node count as our real network.
 
+It is immediately obvious that there is a heavy right tail on our real network - following a power law distribution. And this should come as no surprise given the previous distribution plots we showed you. This points towards a so called "scale-free" network which is common in natural networks. The implication of this are large hubs within the network - large connected components. This is also evident by simply observing the visualization. 
 
+More concretely it is evident that a few movies are hyper popular, and dominate the network landscape. Whereas a large amount of movies are much more sparsely connected. 
 
+## Further Analysis
+
+This type of phenomena has been given a name by network scientists; the "Small World Property". 
 
 
 
