@@ -54,9 +54,15 @@ It is immediately obvious that there is a heavy right tail on our real network -
 
 More concretely it is evident that a few movies are hyper popular, and dominate the network landscape. Whereas a large amount of movies are much more sparsely connected. 
 
-## Further Analysis
+## Clustering Coefficient
 
-This type of phenomena has been given a name by network scientists; the "Small World Property". 
+This type of phenomena has been given a name by network scientists; the "Small World Property". To get a better feel for this property we will look at each giant component of the random vs. the real graph. These giant components are large structures that emerge in networks where most of the nodes exist within it. Our real network has entered into the so called supercritical regime where such a component can readily form. 
+
+We can compute the average shortest paths between nodes in these components, as well as the clustering coefficient (CC). The CC tells us about the likelihood that neighbouring nodes are also connected to each other. In other words, it tells us about how closely related large clusters of nodes are, not just immediate neighbours. Computing these figures we get that - when selecting two random nodes from this giant component we are on average just 5 handshakes away in both networks. But the CC tells a different story: just 0.0005 for the random network. 0.1794 for the real network. So, a substantial increase in 'togetherness' between nodes. 
+
+All of this evidence simply suggests that the network structure closely mimics that of other naturally emerging networks making it a great candidate for further community analysis:
+
+## Community Detection
 
 
 
