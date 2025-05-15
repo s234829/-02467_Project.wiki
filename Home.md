@@ -110,9 +110,39 @@ Lastly, action is dominated by popular superhero movies as well as epics like th
 
 Overall these plots are meant to give the reader an overview of each community. The movies were picked based on access to a proper image URL and movie title in the original dataset. Therefore the top picks are not necessarily representative of the absolute most popular movies in each community - since many of these lacked the important metadata. This should still give a clear and interesting insight into the inner workings of the co-reviews network. 
 
+## Centrality Measures
 
+The last thing we want to look at before delving into natural language are the most influential movies in the network. As we have demonstrated thus far, a few hyper popular movies dominate our landscape. Centrality measures can help us locate these most dominating nodes. We will use two measures, eigen centrality and closeness centrality. 
 
+Eigen centrality tells us about nodes that are part of dense, highly connected groups. Crucially they are nodes whose neighbours are themselves influential. It will pick out highly influential movies even from niches or smaller communities. 
 
+Closeness centrality measures nodes that are efficiently connected to a diverse number of locations within the entire graph. They are movies that are just popular/co-reviewed independent of communities or niches. The big hitters. We have taken the top 10 movies (with available titles) for each score:
+
+| Rank | Movie Title                        | Eigenvector Score |
+|------|------------------------------------|-------------------|
+| 1    | Star Wars: The Complete Saga       | 0.1827            |
+| 2    | The Christmas Card                 | 0.1496            |
+| 3    | Star Wars: The Force Awakens       | 0.1476            |
+| 4    | A Christmas Kiss                   | 0.1366            |
+| 5    | Batman v Superman: Ultimate Edition| 0.1335            |
+| 6    | The Christmas Ornament             | 0.1330            |
+| 7    | Man of Steel                       | 0.1320            |
+| 8    | A Very Merry Mix-Up                | 0.1312            |
+| 9    | Star Trek Beyond                   | 0.1274            |
+| 10   | Best Christmas Party Ever          | 0.1196            |
+
+| Rank | Movie Title                                | Closeness Score |
+|------|--------------------------------------------|-----------------|
+| 1    | Star Wars: The Complete Saga               | 0.2286          |
+| 2    | Star Wars: The Force Awakens               | 0.2240          |
+| 3    | Downton Abbey: Season 4                    | 0.2204          |
+| 4    | The Avengers: The Complete Emma Peel Set   | 0.2180          |
+| 5    | The Twilight Zone: Complete Collection     | 0.2143          |
+| 6    | Man of Steel                               | 0.2113          |
+| 7    | Firefly: The Complete Series               | 0.2107          |
+| 8    | Batman v Superman: Ultimate Edition        | 0.2107          |
+| 9    | The Hobbit: Desolation of Smaug (SE)       | 0.2104          |
+| 10   | John Carter                                | 0.2094          |
 
 
 
