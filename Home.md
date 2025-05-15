@@ -62,14 +62,33 @@ We can compute the average shortest paths between nodes in these components, as 
 
 All of this evidence simply suggests that the network structure closely mimics that of other naturally emerging networks making it a great candidate for further community analysis:
 
-## Community Detection
+## Community Detection and Genre Assortativity
 
+Now we will delve into communities. Using these we will be able to figure out what kind of movies are actually grouped together in the review network. These patterns are not just interesting because they will help explain the bulk of the graph structure itself, but also because we will get direct access to the consumer patterns of Amazon users. Namely, how niche communities emerge with particular interests in specific genres or movie types. This is a powerful tool in future movie recommendation. If you happen to like a movie in a particular niche there will be an immediate return of options from likeminded individuals. Community analysis therefore provide strong basis for a targeted recommendation algorithm. 
 
+For each of our communities of interest, we have also calculated a genre assortativity score. The assortativity score will help quantify the degree to which movies within each community are reviewed alongside ones with the same genre. A higher score therefore, indicates stronger genre cohesion within a community. Communities with high assortativity will be those with particular niche interests which again, can help evaluate the most appropriate recommendations. 
 
+After finding communities we have sorted for those with at least 100 nodes to get the following table:
 
+| Community ID | Size   | Dominant Genre     | Genre Assortativity  |
+|--------------|--------|--------------------|----------------------|
+| 17           | 423    | Drama              | 0.50                 |
+| 5            | 865    | Science Fiction    | 0.32                 |
+| 1            | 1783   | Comedy             | 0.30                 |
+| 13           | 1075   | Drama              | 0.23                 |
+| 3            | 548    | Drama              | 0.22                 |
+| 2            | 3404   | Action             | 0.21                 |
+| 147          | 2380   | Action             | 0.15                 |
+| 37           | 122    | Anime              | 0.16                 |
+| 44           | 428    | Fitness            | 0.14                 |
+| 8            | 2868   | Drama              | 0.14                 |
+| 10           | 2032   | Drama              | 0.11                 |
+| 9            | 2304   | Drama              | 0.05                 |
+| 11           | 224    | Drama              | -0.05                |
 
+In terms of assortativity the main outlier is community 17 which almost entirely consists of drama movies. Drama also makes up the bulk of our communities with 6 other mainly, drama communities being detected of considerable sizes. And generally the community detection reveals that the network is in spite of our efforts quite noisy. Not necessarily in a bad way, but noisy in the sense that the co-reviews are not always very neatly relegated to particular niches. Off course, one would neither expect regular consumers to only purchase and review particular content from one genre - it seems that the vast majority of our users have varied taste which is evident by generally a lower assortativity score. But there are still clear differentiators among the communities. Particularly, science fiction and comedy have a moderately strong score indicating focussed communities. It's also important to note that these numbers are somewhat skewed due to many (but not all) movies having multiple genres listed. The dominant genre therefore, is the most prevalent. Action/Adventure were genres that were highly prevalent in all communities though rarely the highest. 
 
-
+We have picked out communities, 44, 37, 17, 5, 1 and 2 to get a closer look:
 
 
 
