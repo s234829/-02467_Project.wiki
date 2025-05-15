@@ -32,7 +32,15 @@ But, with this size the scope becomes computationally viable and as you will see
 
 ** indsæt et super nice billede af grafen med farver fra communities::: :)
 
-Now that we have sizeable dataset we can create our graph. 
+Now that we have sizeable dataset we can create our graph. We start by connecting two ASIN's together if a single user has reviewed both. That means, each node is an ASIN with an associated movie title and one or more user reviews. The edge strength therefore represent _how many times_ some user has reviewed _both_ movies. That also means, if a single user has just 100 reviews they introduce:
+
+
+$$ \text{Edges} = n \cdot (n - 1) / 2 = 100 \cdot 99 / 2 = 4,950 $$
+
+
+Unique edges. Therefore we have pruned the graph to only include edges that have a weight of at least 2. Before doing so we had 34,332 nodes and 2,651,063 edges. 
+
+Our final graph has 20,711 nodes and 91,728 edges.
 
 
 
