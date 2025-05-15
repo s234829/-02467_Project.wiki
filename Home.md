@@ -1,8 +1,8 @@
-### Amazon Movie Reviews Network
+# Amazon Movie Reviews Network
 
 *insert about the project page here*
 
-## The dataset
+# The dataset
 
 The dataset used in this project is the "Amazon Reviews" dataset collected in 2023 by McAuley Lab. You can check it out yourself by visiting:
 
@@ -18,7 +18,7 @@ The left histogram shows that the vast majority of Movies have less than ~1000 r
 
 Overall the dataset is quite large. 7GB uncompressed and 17M+ reviews (rows) and a whopping 1 Billion tokens. This needs to be cut down.
 
-## Data Cleaning
+##  Data Cleaning
 
 Our data cleaning efforts are immediately very easy. Since our goal is to create meaningful community analysis we want to remove noisy or 'irrelevant' review data that might not meaningfully contribute semantically, and structurally. 
 
@@ -28,7 +28,7 @@ After taking these precautions we reduce the size down to just 34,333 higher qua
 
 But, with this size the scope becomes computationally viable and as you will see - still with interesting insights.
 
-## Creating the Graph: Co-Reviews
+##  Creating the Graph: Co-Reviews
 
 ** indsæt et super nice billede af grafen med farver fra communities::: :)
 
@@ -42,8 +42,9 @@ Unique edges. Therefore we have pruned the graph to only include edges that have
 
 Our final graph has 20,711 nodes and 91,728 edges.
 
+# Network Analysis
 
-
+In this section we wish to first investigate the general features of the graph. Getting an overview of its general structure will allow us to gain insights into what kind of communities are forming among the users, what movies tend to attract similar consumer habits and indeed what Movies might dominate the network. With these insights we can for instance generate intelligent recommendations to users. Lets first look at the degree distribution:
 
 
 
