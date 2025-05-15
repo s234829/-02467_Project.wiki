@@ -16,14 +16,23 @@ The meta portion contains the metadata. Most of it is not important. We will gat
 
 The left histogram shows that the vast majority of Movies have less than ~1000 reviews with a few extremely popular movies creating a long right tail. Similarly, the right plot shows an identical tendency among users. Most users have written less than ~50 reviews where a few prolific writers are in the 200+ range. 
 
-Overall the dataset is quite large. 7GB uncompressed and 17M+ reviews (rows). This needs to be cut down.
+Overall the dataset is quite large. 7GB uncompressed and 17M+ reviews (rows) and a whopping 1 Billion tokens. This needs to be cut down.
 
 ## Data Cleaning
 
+Our data cleaning efforts are immediately very easy. Since our goal is to create meaningful community analysis we want to remove noisy or 'irrelevant' review data that might not meaningfully contribute semantically, and structurally. 
 
+Firstly we are removing all unverified purchases, people that never got a 'helpful vote' are removed as well. And to keep every entry as rich as possible we will only select reviews with 10 words or more. Since Amazon is an enormous marketplace and the world of cinema is vast, products with less than 15 reviews are also removed. We deem that these probably are not very popular movies - these would have a hard time contributing to communities and would introduce a lot of noise. 
 
+After taking these precautions we reduce the size down to just 34,333 higher quality reviews. In spite of this, many of these entries do not have proper movie titles and so in future analysis we will have to reduce the dataset further to facilitate looking up movie titles. We will state as such explicitly if relevant. 
 
+But, with this size the scope becomes computationally viable and as you will see - still with interesting insights.
 
+## Creating the Graph: Co-Reviews
+
+** indsæt et super nice billede af grafen med farver fra communities::: :)
+
+Now that we have sizeable dataset we can create our graph. 
 
 
 
