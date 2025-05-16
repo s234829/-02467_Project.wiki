@@ -1,4 +1,4 @@
-### Group 18: Kristian, Mia, Malika
+                                                            Group 18: Kristian, Mia, Malika
 ## About the project
 
 We work with the public dataset of "Amazon reviews 2023", which you can read more about in the [data section](https://github.com/s234829/-02467_Project/wiki/Data). We only work with the Movies and TV products and their reviews. We have selected this dataset because we wish to investigate how **constructing a co-reviews graph can find patterns in consumer behaviour of movies** as well as **sentiment of reviews for movies/TV shows changed over time**. We were also intrigued by the idea of making an intelligent recommendation system.
