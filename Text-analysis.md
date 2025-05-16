@@ -15,5 +15,11 @@ We see that a clear majority of the reviews are positive. We created a histogram
 ##  Word cloud
 A word cloud is a way of visualizing the most frequent words used in the reviews of a community. This can both help use see what the community is about and, which kinds of words are used to describe its members. 
 
+<div align="center">
+<img src="https://github.com/s234829/-02467_Project/blob/main/Figures/word_cloud.png" width="600">
+</div>
+
+<figcaption>Figure 3: Word cloud showing most frequent words from each community</figcaption>
+
 ## References
 [?] S. Bird, E. Klein, and E. Loper, Natural Language Toolkit (NLTK). Available: [NLTK Documentation](https://www.nltk.org/index.html)
