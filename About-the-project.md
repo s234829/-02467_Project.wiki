@@ -20,13 +20,3 @@ In this project we show how to use a public dataset of Amazon review data to con
 > **
 
 We have also attatched an explainer notebook which can be found in the root directory - containing more detailed analysis and particulars about the methods used or rationale behind our decisions. 
-
-
-
-$$2+2=4 \leftrightarrow 2^2$$
-
-<figure>
-    <img src="https://github.com/s234829/-02467_Project/blob/main/Graph.png"
-         alt="Network graph test">
-    <figcaption>Testing if I can edit an image in markdown.</figcaption>
-</figure>
