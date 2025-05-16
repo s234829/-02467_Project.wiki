@@ -28,6 +28,7 @@ All of this evidence simply suggests that the network structure closely mimics t
 ![](https://github.com/s234829/-02467_Project/blob/main/Figures/Color_Labels_Network.png)
 
 <br>
+
 | Community ID | HEX Code | Colour Name   |
 |-------------|----------|----------------|
 | 44          | #FF0000  | Red            |
