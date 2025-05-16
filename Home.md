@@ -8,10 +8,11 @@ In this project we show how to use a public dataset of Amazon review data to con
 **Our scope covers an easy to digest website covering the following:**
 
 1. The data collection and cleaning:
-> 
+> How we reduce and clean the [Amazon Dataset](https://amazon-reviews-2023.github.io/) to get it into a manageable and higher quality state.
 2. Network statistics, community detection and overview
 > Both visual and numeric methods are used to explore each community, using network science and exploratory analysis.
 3. Natural Language Processing and sentiment analysis
+> **
 
 # The dataset
 
