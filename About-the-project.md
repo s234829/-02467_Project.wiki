@@ -14,4 +14,4 @@ In this project we show how to use a public dataset of Amazon review data to con
 3. Natural Language Processing and sentiment analysis
 > **
 
-We have also attatched an explainer notebook which can be found in the root directory - containing more detailed analysis and particulars about the methods used or rationale behind our decisions. 
+We have also attatched an explainer notebook which can be found in the root directory - containing more detailed analysis and particulars about the methods used or rationale behind our decisions. There is also a [link here to view it in Nbviewer](https://nbviewer.org/github/s234829/-02467_Project/blob/main/explainer_notebook.ipynb)
