@@ -67,6 +67,8 @@ All of this evidence simply suggests that the network structure closely mimics t
 
 Now we will delve into communities. Using these we will be able to figure out what kind of movies are actually grouped together in the review network. These patterns are not just interesting because they will help explain the bulk of the graph structure itself, but also because we will get direct access to the consumer patterns of Amazon users. Namely, how niche communities emerge with particular interests in specific genres or movie types. This is a powerful tool in future movie recommendation. If you happen to like a movie in a particular niche there will be an immediate return of options from likeminded individuals. Community analysis therefore provide strong basis for a targeted recommendation algorithm. 
 
+Above you will find a visualization of the graph which each community colored in. Clear clusters emerge. A large amount of smaller 'islands' with isolated nodes also occupy the periphery. These are the clusters of movies with just a few connections between them but are otherwise not connected to the rest of the graph. We wont be looking into these in detail.
+
 For each of our communities of interest, we have also calculated a genre assortativity score. The assortativity score will help quantify the degree to which movies within each community are reviewed alongside ones with the same genre. A higher score therefore, indicates stronger genre cohesion within a community. Communities with high assortativity will be those with particular niche interests which again, can help evaluate the most appropriate recommendations. 
 
 After finding communities we have sorted for those with at least 100 nodes to get the following table:
