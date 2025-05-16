@@ -1,4 +1,28 @@
-Here we will write about and show the network
+
+
+
+
+# Network Analysis
+
+In this section we wish to first investigate the general features of the graph. Getting an overview of its general structure will allow us to gain insights into what kind of communities are forming among the users, what movies tend to attract similar consumer habits and indeed what Movies might dominate the network. With these insights we can for instance generate intelligent recommendations to users. Lets first look at the degree distribution:
+
+![Degree Distribution](https://github.com/s234829/-02467_Project/blob/main/Figures/degree_dist.png)
+
+Each of our network nodes has a degree. This is simply the amount of edges connected to it. In other words, how many other nodes are connected to it. This degree distribution can tell us a lot about the structural make up of the network. On the loglog plot above you see on the x-axis the degree k of a node, and on the y-axis the probability that a node has degree k. We have plotted a random network for comparison with same probability and node count as our real network.
+
+It is immediately obvious that there is a heavy right tail on our real network - following a power law distribution. And this should come as no surprise given the previous distribution plots we showed you. This points towards a so called "scale-free" network which is common in natural networks. The implication of this are large hubs within the network - large connected components. This is also evident by simply observing the visualization. 
+
+More concretely it is evident that a few movies are hyper popular, and dominate the network landscape. Whereas a large amount of movies are much more sparsely connected. 
+
+## Clustering Coefficient
+
+This type of phenomena has been given a name by network scientists; the "Small World Property". To get a better feel for this property we will look at each giant component of the random vs. the real graph. These giant components are large structures that emerge in networks where most of the nodes exist within it. Our real network has entered into the so called supercritical regime where such a component can readily form. 
+
+We can compute the average shortest paths between nodes in these components, as well as the clustering coefficient (CC). The CC tells us about the likelihood that neighbouring nodes are also connected to each other. In other words, it tells us about how closely related large clusters of nodes are, not just immediate neighbours. Computing these figures we get that - when selecting two random nodes from this giant component we are on average just 5 handshakes away in both networks. But the CC tells a different story: just 0.0005 for the random network. 0.1794 for the real network. So, a substantial increase in 'togetherness' between nodes. 
+
+All of this evidence simply suggests that the network structure closely mimics that of other naturally emerging networks making it a great candidate for further community analysis:
+
+## Community Detection and Genre Assortativity
 
 <div align="center">
   <img src="https://github.com/s234829/-02467_Project/blob/main/Figures/network_with_Community.png" alt="Network with committees"> <br>
@@ -24,32 +48,6 @@ Here we will write about and show the network
 | 37          | #8A2BE2  | Blue Violet    |
 <br>
 Table 1: Community IDs and their colours in the graph
-
-
-# Network Analysis
-
-In this section we wish to first investigate the general features of the graph. Getting an overview of its general structure will allow us to gain insights into what kind of communities are forming among the users, what movies tend to attract similar consumer habits and indeed what Movies might dominate the network. With these insights we can for instance generate intelligent recommendations to users. Lets first look at the degree distribution:
-
-![Degree Distribution](https://github.com/s234829/-02467_Project/blob/main/Figures/degree_dist.png)
-
-Each of our network nodes has a degree. This is simply the amount of edges connected to it. In other words, how many other nodes are connected to it. This degree distribution can tell us a lot about the structural make up of the network. On the loglog plot above you see on the x-axis the degree k of a node, and on the y-axis the probability that a node has degree k. We have plotted a random network for comparison with same probability and node count as our real network.
-
-It is immediately obvious that there is a heavy right tail on our real network - following a power law distribution. And this should come as no surprise given the previous distribution plots we showed you. This points towards a so called "scale-free" network which is common in natural networks. The implication of this are large hubs within the network - large connected components. This is also evident by simply observing the visualization. 
-
-More concretely it is evident that a few movies are hyper popular, and dominate the network landscape. Whereas a large amount of movies are much more sparsely connected. 
-
-## Clustering Coefficient
-
-This type of phenomena has been given a name by network scientists; the "Small World Property". To get a better feel for this property we will look at each giant component of the random vs. the real graph. These giant components are large structures that emerge in networks where most of the nodes exist within it. Our real network has entered into the so called supercritical regime where such a component can readily form. 
-
-We can compute the average shortest paths between nodes in these components, as well as the clustering coefficient (CC). The CC tells us about the likelihood that neighbouring nodes are also connected to each other. In other words, it tells us about how closely related large clusters of nodes are, not just immediate neighbours. Computing these figures we get that - when selecting two random nodes from this giant component we are on average just 5 handshakes away in both networks. But the CC tells a different story: just 0.0005 for the random network. 0.1794 for the real network. So, a substantial increase in 'togetherness' between nodes. 
-
-All of this evidence simply suggests that the network structure closely mimics that of other naturally emerging networks making it a great candidate for further community analysis:
-
-## Community Detection and Genre Assortativity
-
-![](https://github.com/s234829/-02467_Project/blob/main/Figures/network_communities.png)
-![](https://github.com/s234829/-02467_Project/blob/main/Figures/output%20(1).png)
 
 Now we will delve into communities. Using these we will be able to figure out what kind of movies are actually grouped together in the review network. These patterns are not just interesting because they will help explain the bulk of the graph structure itself, but also because we will get direct access to the consumer patterns of Amazon users. Namely, how niche communities emerge with particular interests in specific genres or movie types. This is a powerful tool in future movie recommendation. If you happen to like a movie in a particular niche there will be an immediate return of options from likeminded individuals. Community analysis therefore provide strong basis for a targeted recommendation algorithm. 
 
