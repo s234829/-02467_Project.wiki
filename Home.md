@@ -91,21 +91,27 @@ In terms of assortativity the main outlier is community 17 which almost entirely
 We have picked out communities, 44, 37, 17, 5, 1 and 2 to get a closer look. In each plot the most popular movies within each community as judged by the amount of reviews it got, as well as its genre frequency is plotted:
 
 ![](https://github.com/s234829/-02467_Project/blob/main/Figures/comm44.png)
+
 This is clearly a hyper focussed fitness/exercise community. It consists almost exclusively of training videos.
 
 ![](https://github.com/s234829/-02467_Project/blob/main/Figures/comm37.png)
+
 37 is another niche community consisting of Anime. Although Anime has recently caught on in western culture they remain a small part of our reviewer network.
 
 ![](https://github.com/s234829/-02467_Project/blob/main/Figures/comm17.png)
+
 This was the community with the highest assortativity score. Movies seem to not just be drama related but specifically about religious themes which makes it unique compared to the other drama related communities.
 
 ![](https://github.com/s234829/-02467_Project/blob/main/Figures/comm5.png)
+
 Science Fiction remains a highly popular genre, where community 5 had the second highest assortativity score. Surprisingly a movie like The Little Mermaid is also present here indicating that this community has a cross-over with generally popular content, or perhaps more kids targeted content in general. The broad genre frequency supports this. 
 
 ![](https://github.com/s234829/-02467_Project/blob/main/Figures/comm1.png)
+
 Comedy is spearheaded by the popular sitcom Friends. But seem to also be generally targeted to classic american movies and TV shows.
 
 ![](https://github.com/s234829/-02467_Project/blob/main/Figures/comm2.png)
+
 Lastly, action is dominated by popular superhero movies as well as epics like the lord of the rings. Here we also see a popular movie Titanic, again indicating that communities are rarely hyper specific but overlaps generally with popular content - yet shifted in particular directions. 
 
 Overall these plots are meant to give the reader an overview of each community. The movies were picked based on access to a proper image URL and movie title in the original dataset. Therefore the top picks are not necessarily representative of the absolute most popular movies in each community - since many of these lacked the important metadata. This should still give a clear and interesting insight into the inner workings of the co-reviews network. 
