@@ -1,7 +1,7 @@
 We chose to look closer at the sentiment of the reviews in general and investigate the most impactful movies from our community clustering. 
 
 ## Sentiment analysis
-At first, we looked at the general sentiment of all reviews. We used Natural Language Toolkit[?] (NLTK) to get a sentiment analysis of the review text. NLTK is a tool, that can provide a combined sentiment score based on the entire text. It uses a lexicon with known words and scores. The sentiment score will be a result from -1 to 1, where -1 is very negative and 1 is very positive. 
+At first, we looked at the general sentiment of all reviews. We used Natural Language Toolkit[1] (NLTK) to get a sentiment analysis of the review text. NLTK is a tool, that can provide a combined sentiment score based on the entire text. It uses a lexicon with known words and scores. The sentiment score will be a result from -1 to 1, where -1 is very negative and 1 is very positive. 
 <div align="center">
 <table><tr>
   <td><img src="https://github.com/s234829/-02467_Project/blob/main/Figures/sentiment%20category%20distribution.png" width="500"></td>
@@ -22,4 +22,4 @@ A word cloud is a way of visualizing the most frequent words used in the reviews
 <figcaption>Figure 3: Word cloud showing most frequent words from each community</figcaption>
 
 ## References
-[?] S. Bird, E. Klein, and E. Loper, Natural Language Toolkit (NLTK). Available: [NLTK Documentation](https://www.nltk.org/index.html)
+[1] S. Bird, E. Klein, and E. Loper, Natural Language Toolkit (NLTK). Available: [NLTK Documentation](https://www.nltk.org/index.html)
