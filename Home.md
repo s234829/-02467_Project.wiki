@@ -14,6 +14,8 @@ In this project we show how to use a public dataset of Amazon review data to con
 3. Natural Language Processing and sentiment analysis
 > **
 
+We have also attatched an explainer notebook which can be found in the root directory - containing more detailed analysis and particulars about the methods used or rationale behind our decisions. 
+
 # The dataset
 
 The dataset used in this project is the "Amazon Reviews" dataset collected in 2023 by McAuley Lab. You can check it out yourself by visiting:
