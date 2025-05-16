@@ -28,7 +28,7 @@ But, with this size the scope becomes computationally viable and as you will see
 ## Final dataset
 We merge the meta and review data on ASIN, which means we connect the reviews to the movie.
 This is the merged dataset, that we use for all further analysis. <br>
-You can download it here (link, might not be possible since github file size limit)
+You can download it [here](https://drive.google.com/file/d/1ppGg2aazhYTRW9Bu_1ijs2bxDF1yMz9D/view?usp=sharing)
 
 ## References
 [1] Y. Hou, J. Li, Z. He, A. Yan, X. Chen, and J. McAuley, "Bridging Language and Items for Retrieval and Recommendation," *arXiv preprint arXiv:2403.03952*, 2024.  [arXiv link](https://arxiv.org/abs/2403.03952)
