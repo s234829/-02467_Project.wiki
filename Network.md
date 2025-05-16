@@ -1,7 +1,3 @@
-
-
-
-
 # Network Analysis
 
 In this section we wish to first investigate the general features of the graph. Getting an overview of its general structure will allow us to gain insights into what kind of communities are forming among the users, what movies tend to attract similar consumer habits and indeed what Movies might dominate the network. With these insights we can for instance generate intelligent recommendations to users. Lets first look at the degree distribution:
@@ -29,8 +25,9 @@ All of this evidence simply suggests that the network structure closely mimics t
 <figcaption>Figure .: Network with committees colour codes as seen in the table below </figcaption>
 </div>
 
-<br>
+![](https://github.com/s234829/-02467_Project/blob/main/Figures/Color_Labels_Network.png)
 
+<br>
 | Community ID | HEX Code | Colour Name   |
 |-------------|----------|----------------|
 | 44          | #FF0000  | Red            |
