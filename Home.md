@@ -1,13 +1,9 @@
-# Amazon Movie Reviews Network
+# Exam Project in 02467 - Social Science - DTU Lyngby
 
+In this github wiki you will find the full project embedded.
 
+Use the navigation menu to the right to find every section.
 
-
-
-
-# Natural Language Processing
-
-please write something here :)
 
 
 
