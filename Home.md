@@ -38,9 +38,9 @@ Now that we have sizeable dataset we can create our graph. We start by connectin
 $$ \text{Edges} = n \cdot (n - 1) / 2 = 100 \cdot 99 / 2 = 4,950 $$
 
 
-Unique edges. Therefore we have pruned the graph to only include edges that have a weight of at least 2. Before doing so we had 34,332 nodes and 2,651,063 edges. 
+Unique edges. Due to this effect, the unmodified graph explode in edge count (34,332 nodes and 2,651,063 edges). Besides, nodes with just weight 1 wont be particularly interesting for community analysis. We want to find communities that are actually representative of interests across _many_ people. Therefore we have pruned the graph to only include edges that have a weight of at least 2. This dramatically reduces the size of the graph, making it viable to compute on - but it also means the graph itself is more relevant in the sense that it better captures communities, not just single person interests. 
 
-Our final graph has 20,711 nodes and 91,728 edges.
+Our final graph then, has 20,711 nodes and 91,728 edges.
 
 # Network Analysis
 
