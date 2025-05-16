@@ -62,9 +62,8 @@ All of this evidence simply suggests that the network structure closely mimics t
 
 ## Community Detection and Genre Assortativity
 
-| Community IDs |
-|---------------|
-| <span style="color:#a6cee3">44</span> \| <span style="color:#1f78b4">1</span> \| <span style="color:#b2df8a">2</span> \| <span style="color:#33a02c">3</span> \| <span style="color:#fb9a99">5</span> \| <span style="color:#e31a1c">147</span> \| <span style="color:#fdbf6f">8</span> \| <span style="color:#fdbf6f">9</span> \| <span style="color:#cab2d6">10</span> \| <span style="color:#6a3d9a">11</span> \| <span style="color:#ffff99">13</span> \| <span style="color:#b15928">17</span> \| <span style="color:#b15928">37</span> |
+![](https://github.com/s234829/-02467_Project/blob/main/Figures/network_communities.png)
+![](https://github.com/s234829/-02467_Project/blob/main/Figures/output%20(1).png)
 
 Now we will delve into communities. Using these we will be able to figure out what kind of movies are actually grouped together in the review network. These patterns are not just interesting because they will help explain the bulk of the graph structure itself, but also because we will get direct access to the consumer patterns of Amazon users. Namely, how niche communities emerge with particular interests in specific genres or movie types. This is a powerful tool in future movie recommendation. If you happen to like a movie in a particular niche there will be an immediate return of options from likeminded individuals. Community analysis therefore provide strong basis for a targeted recommendation algorithm. 
 
