@@ -21,5 +21,13 @@ A word cloud is a way of visualizing the most frequent words used in the reviews
 
 <figcaption>Figure 3: Word cloud showing most frequent words from each community</figcaption>
 
+For most of the communities, the TF-IDF words include common and generic terms such as 'love', 'movi(e)', 'great', and 'watch', which do not provide much specific insight into the nature of the community or the type of content its members are engaging with. These communities appear to be centered around general entertainment, covering a broad range of popular movies and shows without a strong thematic focus. The only way we know more about these communities is through the top title in each community. However, communities 44 and 37 stand out from the rest as we can see that the TF-IDF words do in fact provide information about the nature of the community. Hence, we have decided to focus and describe these in further detail.
+
+Community 44:
+This community's top TF-IDF words include: 'workout', 'yoga', 'dvd', 'exercise', and 'routine'. The top movie in this community is The Green Mile (Single Disc); however, the dominant words in the word cloud indicate that the community is centered around fitness, health, and exercise-related video content. This suggests that the users in this community are likely to be interested in home workout DVDs, yoga sessions, and guided fitness routines, which reflects in the frequent use of words associated with fitness. The presence of The Green Mile as the top reviewed movie could indicate that this community contains a small subgroup that reviews both fitness DVDs and classic drama movies. It is also possible that users interested in fitness DVDs also happen to engage with certain popular movies, like The Green Mile.
+
+Community 37:
+This community's top TF-IDF words include: 'anime', 'season', 'love', 'series', 'episode', and 'dvd'. The top reviewed movie is Masterpiece Classic: Downton Abbey, Season 3 [Blu-ray] which is a Western period drama, however, the dominant vocabulary strongly reflects a focus on anime and serialized storytelling genres. Nevertherless, Downtown Abbey being the top reviewed show still makes sense because it is a series and the frequent mention of words such as 'anime', 'series', and 'episode' suggests that this community gravitates toward episodic content where fans engage by reviewing shows season by season.
+
 ## References
 [1] S. Bird, E. Klein, and E. Loper, Natural Language Toolkit (NLTK). Available: [NLTK Documentation](https://www.nltk.org/index.html)
