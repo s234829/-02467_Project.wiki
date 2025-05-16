@@ -5,7 +5,8 @@ We work with the public dataset of "Amazon reviews 2023", which you can read mor
 
 In this project, we show how to use a public dataset of Amazon review data to construct a network with communities. Using the tools we have learned in computational social science, we explore the dataset and the network to get a better understanding of the patterns and trends. We discover that there are clear distinguishing communities with quite closely line up with the genre. This tells us something about the customers reviewing habits.
 
-**Our scope covers covering the following:**
+### Scope
+Our scope covers covering the following:
 
 1. The data collection and cleaning:
 > How we reduce and clean the [Amazon Dataset](https://amazon-reviews-2023.github.io/) to get it into a manageable and higher quality state.
