@@ -13,7 +13,7 @@ At first, we looked at the general sentiment of all reviews. We used Natural Lan
 We see that a clear majority of the reviews are positive. We created a histogram of the sentiment distribution to see if the neutral threshold has set correctly. From Figure 2 we could see that a large part of the reviews were significantly positive. 
 
 ##  Word cloud
-A word cloud is a way of visualizing the most frequent words used in the reviews of a community. This can both help use see what the community is about and, which kinds of words are used to describe its members. 
+A word cloud is a way of visualizing the most frequent words used in the reviews of a community. This can both help use see what the community is about and, which kinds of words are used to describe its members. The most frequent words were found by calculating the TF-IDF (Term Frequency - Inverse Document Frequency) which measures how important a particular word, is relative to a collection of documents. It downweights frequent words (such as "the", "is", and "and") and highlights rare but important words in a specific document. The following figure shows the word clouds that we generated for each community.
 
 <div align="center">
 <img src="https://github.com/s234829/-02467_Project/blob/main/Figures/word_cloud.png" width="900">
